@@ -1,0 +1,8 @@
+com\xogsom\fingerprint\service\SourceAfisService$MatchResult.class
+com\xogsom\fingerprint\model\CreateTemplateResponse.class
+com\xogsom\fingerprint\controller\FingerprintController.class
+com\xogsom\fingerprint\service\SourceAfisService.class
+com\xogsom\fingerprint\FingerprintServiceApplication.class
+com\xogsom\fingerprint\model\MatchResponse.class
+com\xogsom\fingerprint\model\MatchRequest.class
+com\xogsom\fingerprint\model\CreateTemplateRequest.class
